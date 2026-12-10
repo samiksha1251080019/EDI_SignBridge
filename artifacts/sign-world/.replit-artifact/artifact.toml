@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Sign World"
+description = "A colorful, child-friendly React app for learning the English alphabet through Indian Sign Language lessons with placeholder letter images and videos."
+version = "1.0.0"
+id = "artifacts/sign-world"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22068
+
+[services.development]
+run = "pnpm --filter @workspace/sign-world run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sign-world", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/sign-world/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22068"
+BASE_PATH = "/"

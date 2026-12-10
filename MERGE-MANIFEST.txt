@@ -1,0 +1,9 @@
+Combined from:
+- SignWorld-updated.zip (original modules, recognition, stories, teacher dashboard, datasets and backend/shared workspace)
+- SignBridge-Kids-Learning-System(1).zip (redesigned child-friendly interface and new learning pages)
+
+Merge policy:
+- The kids-system version takes precedence for files present in both archives, preserving its redesigned UI.
+- Files unique to the original archive are retained.
+- Routes were combined for redesigned learning pages plus original story and camera-check pages.
+- Original advanced teacher dashboard is available at /teacher/advanced.
