@@ -13,7 +13,7 @@ export default function QuizPage() {
           <p className="sw-eyebrow">Test your signing</p>
           <h1 className="sw-learn-title">Sign <span>Quiz</span></h1>
           <p className="sw-quiz-subtitle">
-            Look at the sign and pick the matching letter.
+            Explore four quiz styles, choose your difficulty and practise the ISL alphabet with instant feedback.
           </p>
         </div>
         <div className="sw-quiz-heading-actions">
